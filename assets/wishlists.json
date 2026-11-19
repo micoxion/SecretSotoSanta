@@ -369,7 +369,27 @@
         },
         {
             "name" : "Pippin",
-            "wishlist" : []
+            "wishlist" : [
+                {
+                    "name" : "R.C. Car"
+                },
+                {
+                    "name" : "Dollhouse furniture (Beds/Pillows)"
+                },
+                {
+                    "name" : "Calico Critters Car"
+                },
+                {
+                    "name" : "Bicycle"
+                },
+                {
+                    "name" : "Calico Critters Family - Rabbits"
+                },
+                {
+                    "link" : "https://www.amazon.com/hz/wishlist/ls/3G3CBG0C9WUCY?ref_=wl_share",
+                    "name" : "Amazon Wishlist"
+                }
+            ]
         }
     ]
 }
