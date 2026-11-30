@@ -1,3 +1,54 @@
+.pannel-parent {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pannel-button {
+    font-size: 20px;
+    margin: 10px;
+    width: 10em;
+    height: 10em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(156, 61, 61);
+    border-color: rgb(156, 61, 61);
+    border-width: 5px;
+    border-style: solid;
+    cursor: pointer;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes rotate {
+    to {
+        --angle: 360deg;
+    }
+}
+
+.pannel-button:hover {
+    border-image: repeating-conic-gradient(from var(--angle), red 0%, white 5%, red 10%) 1;
+    animation: 2s rotate linear infinite;
+}
+
+.pannel-button a {
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px red,
+                0 0 1em rgb(0, 255, 76),
+                0 0 0.2em rgb(0, 255, 76);
+    text-decoration: none;
+    user-select: none;
+}
+
 html {
     background-color: rgb(110, 22, 22);
 }
@@ -17,7 +68,9 @@ h1.title {
     margin: auto;
     padding: 20px;
     text-align: center;
-    color: white;
+    background-image: repeating-linear-gradient(120deg, green 0%, white 5%, green 10%);
+    background-clip: text;
+    color: transparent;
 }
 
 td.subsection-title {
